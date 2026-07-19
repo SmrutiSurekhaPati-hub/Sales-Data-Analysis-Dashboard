@@ -143,3 +143,17 @@ plt.xticks(rotation=0)
 plt.savefig("region_sales.png")
 
 plt.show()
+# Profit Distribution Histogram
+plt.figure(figsize=(8,5))
+
+plt.hist(df["Profit"], bins=6)
+
+plt.title("Profit Distribution")
+plt.xlabel("Profit")
+plt.ylabel("Number of Products")
+
+plt.grid(True)
+
+plt.savefig("profit_distribution.png")
+
+plt.show()

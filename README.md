@@ -158,17 +158,35 @@ This project demonstrates practical skills in:
 
 ---
 
-## 📸 Sample Dashboard
+## 📸 Dashboard Visualizations
 
-The project generates multiple visualizations, including:
+### 📈 Monthly Sales Trend
 
-* Monthly Sales Trend
-* Product-wise Sales
-* Category-wise Sales
-* Region-wise Sales
-* Profit Distribution
+![Monthly Sales](monthly_sales.png)
 
-*(Upload the generated PNG files to this repository and display them here for a richer GitHub presentation.)*
+---
+
+### 📊 Product-wise Sales
+
+![Product Sales](product_sales.png)
+
+---
+
+### 🥧 Category-wise Sales
+
+![Category Sales](category_sales.png)
+
+---
+
+### 🌍 Region-wise Sales
+
+![Region Sales](region_sales.png)
+
+---
+
+### 💰 Profit Distribution
+
+![Profit Distribution](profit_distribution.png)
 
 ---
 
